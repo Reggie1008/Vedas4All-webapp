@@ -126,8 +126,421 @@
     ]
   },
   {
-    "id": "pronunciation",
+    "id": "consonants",
     "order": 3,
+    "module": "Lesson 2",
+    "title": "Consonants",
+    "subtitle": "Where each sound is made",
+    "summary": "Where each consonant is made in the mouth, place by place from the throat to the lips.",
+    "blocks": [
+      {
+        "type": "steps",
+        "places": [
+          {
+            "id": "lips",
+            "label": "Lips"
+          },
+          {
+            "id": "teeth",
+            "label": "Teeth"
+          },
+          {
+            "id": "roof",
+            "label": "Roof"
+          },
+          {
+            "id": "palate",
+            "label": "Palate"
+          },
+          {
+            "id": "throat",
+            "label": "Throat"
+          }
+        ],
+        "steps": [
+          {
+            "eyebrow": "Lesson 2",
+            "title": "From the throat to the lips",
+            "text": "Consonants are grouped by where your mouth makes them: the throat, the palate, the roof of the mouth (tongue curled back), the teeth, and the lips.\n\nEach group has a pair: one plain, one with a puff of air (written with an h: kha, gha…)."
+          },
+          {
+            "place": "throat",
+            "eyebrow": "Kaṇṭhya · Guttural",
+            "title": "The throat",
+            "text": "At the throat.\n\nEach place has five sounds: two pairs, each one plain and one with a puff of air, then a nasal that sounds through the nose.",
+            "groups": [
+              {
+                "label": "The five",
+                "sounds": [
+                  {
+                    "iast": "ka",
+                    "devanagari": "क",
+                    "audio": "/audio/sounds/ka.mp3"
+                  },
+                  {
+                    "iast": "kha",
+                    "devanagari": "ख",
+                    "audio": "/audio/sounds/kha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "ga",
+                    "devanagari": "ग",
+                    "audio": "/audio/sounds/ga.mp3"
+                  },
+                  {
+                    "iast": "gha",
+                    "devanagari": "घ",
+                    "audio": "/audio/sounds/gha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "ṅa",
+                    "devanagari": "ङ",
+                    "audio": "/audio/sounds/nga.mp3",
+                    "tag": "nasal"
+                  }
+                ]
+              },
+              {
+                "label": "Also made here",
+                "sounds": [
+                  {
+                    "iast": "ha",
+                    "devanagari": "ह",
+                    "audio": "/audio/sounds/ha.mp3",
+                    "tag": "aspirate"
+                  }
+                ]
+              }
+            ],
+            "examples": [
+              {
+                "sound": "kha",
+                "word": "khalyāya"
+              },
+              {
+                "sound": "gha",
+                "word": "jaghanyāya"
+              },
+              {
+                "sound": "ha",
+                "word": "deha"
+              }
+            ],
+            "vowels": [
+              "a",
+              "ā"
+            ]
+          },
+          {
+            "place": "palate",
+            "eyebrow": "Tālavya · Palatal",
+            "title": "The palate",
+            "text": "Tongue against the hard palate.",
+            "groups": [
+              {
+                "label": "The five",
+                "sounds": [
+                  {
+                    "iast": "ca",
+                    "devanagari": "च",
+                    "audio": "/audio/sounds/ca.mp3"
+                  },
+                  {
+                    "iast": "cha",
+                    "devanagari": "छ",
+                    "audio": "/audio/sounds/cha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "ja",
+                    "devanagari": "ज",
+                    "audio": "/audio/sounds/ja.mp3"
+                  },
+                  {
+                    "iast": "jha",
+                    "devanagari": "झ",
+                    "audio": "/audio/sounds/jha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "ña",
+                    "devanagari": "ञ",
+                    "audio": "/audio/sounds/nya.mp3",
+                    "tag": "nasal"
+                  }
+                ]
+              },
+              {
+                "label": "Also made here",
+                "sounds": [
+                  {
+                    "iast": "ya",
+                    "devanagari": "य",
+                    "audio": "/audio/sounds/ya.mp3",
+                    "tag": "semivowel"
+                  },
+                  {
+                    "iast": "śa",
+                    "devanagari": "श",
+                    "audio": "/audio/sounds/sha.mp3",
+                    "tag": "sibilant"
+                  }
+                ]
+              }
+            ],
+            "examples": [
+              {
+                "sound": "cha",
+                "word": "yacchañ ca"
+              },
+              {
+                "sound": "śa",
+                "word": "Śaṅkara"
+              }
+            ],
+            "vowels": [
+              "i",
+              "ī",
+              "e",
+              "ai"
+            ]
+          },
+          {
+            "place": "roof",
+            "eyebrow": "Mūrdhanya · Cerebral",
+            "title": "The roof of the mouth",
+            "text": "Tongue curled back to the roof.\n\nThe dot under ṭ, ḍ, ṇ and ṣ marks this curled-back sound.",
+            "groups": [
+              {
+                "label": "The five",
+                "sounds": [
+                  {
+                    "iast": "ṭa",
+                    "devanagari": "ट",
+                    "audio": "/audio/sounds/tta.mp3"
+                  },
+                  {
+                    "iast": "ṭha",
+                    "devanagari": "ठ",
+                    "audio": "/audio/sounds/ttha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "ḍa",
+                    "devanagari": "ड",
+                    "audio": "/audio/sounds/dda.mp3"
+                  },
+                  {
+                    "iast": "ḍha",
+                    "devanagari": "ढ",
+                    "audio": "/audio/sounds/ddha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "ṇa",
+                    "devanagari": "ण",
+                    "audio": "/audio/sounds/nna.mp3",
+                    "tag": "nasal"
+                  }
+                ]
+              },
+              {
+                "label": "Also made here",
+                "sounds": [
+                  {
+                    "iast": "ra",
+                    "devanagari": "र",
+                    "audio": "/audio/sounds/ra.mp3",
+                    "tag": "semivowel"
+                  },
+                  {
+                    "iast": "ṣa",
+                    "devanagari": "ष",
+                    "audio": "/audio/sounds/ssa.mp3",
+                    "tag": "sibilant"
+                  }
+                ]
+              }
+            ],
+            "examples": [
+              {
+                "sound": "ṭha",
+                "word": "nīlaka̱ṇṭhāya"
+              },
+              {
+                "sound": "ḍha",
+                "word": "mīḍhuṣe"
+              },
+              {
+                "sound": "ṣa",
+                "word": "Ṣaṇmukha"
+              }
+            ],
+            "vowels": [
+              "ṛ",
+              "ṝ"
+            ]
+          },
+          {
+            "place": "teeth",
+            "eyebrow": "Dantya · Dental",
+            "title": "The teeth",
+            "text": "Tongue at the teeth.\n\nCompare the step before: ta here, ṭa there. The same letter with and without the dot is made in two different places.",
+            "groups": [
+              {
+                "label": "The five",
+                "sounds": [
+                  {
+                    "iast": "ta",
+                    "devanagari": "त",
+                    "audio": "/audio/sounds/ta.mp3"
+                  },
+                  {
+                    "iast": "tha",
+                    "devanagari": "थ",
+                    "audio": "/audio/sounds/tha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "da",
+                    "devanagari": "द",
+                    "audio": "/audio/sounds/da.mp3"
+                  },
+                  {
+                    "iast": "dha",
+                    "devanagari": "ध",
+                    "audio": "/audio/sounds/dha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "na",
+                    "devanagari": "न",
+                    "audio": "/audio/sounds/na.mp3",
+                    "tag": "nasal"
+                  }
+                ]
+              },
+              {
+                "label": "Also made here",
+                "sounds": [
+                  {
+                    "iast": "la",
+                    "devanagari": "ल",
+                    "audio": "/audio/sounds/la.mp3",
+                    "tag": "semivowel"
+                  },
+                  {
+                    "iast": "sa",
+                    "devanagari": "स",
+                    "audio": "/audio/sounds/sa.mp3",
+                    "tag": "sibilant"
+                  }
+                ]
+              }
+            ],
+            "examples": [
+              {
+                "sound": "tha",
+                "word": "rathebhyo"
+              },
+              {
+                "sound": "dha",
+                "word": "dharma"
+              },
+              {
+                "sound": "sa",
+                "word": "Sahasra"
+              }
+            ],
+            "vowels": [
+              "ḷ",
+              "ḹ"
+            ]
+          },
+          {
+            "place": "lips",
+            "eyebrow": "Oṣṭhya · Labial",
+            "title": "The lips",
+            "text": "At the lips.",
+            "groups": [
+              {
+                "label": "The five",
+                "sounds": [
+                  {
+                    "iast": "pa",
+                    "devanagari": "प",
+                    "audio": "/audio/sounds/pa.mp3"
+                  },
+                  {
+                    "iast": "pha",
+                    "devanagari": "फ",
+                    "audio": "/audio/sounds/pha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "ba",
+                    "devanagari": "ब",
+                    "audio": "/audio/sounds/ba.mp3"
+                  },
+                  {
+                    "iast": "bha",
+                    "devanagari": "भ",
+                    "audio": "/audio/sounds/bha.mp3",
+                    "tag": "+ air"
+                  },
+                  {
+                    "iast": "ma",
+                    "devanagari": "म",
+                    "audio": "/audio/sounds/ma.mp3",
+                    "tag": "nasal"
+                  }
+                ]
+              },
+              {
+                "label": "Also made here",
+                "sounds": [
+                  {
+                    "iast": "va",
+                    "devanagari": "व",
+                    "audio": "/audio/sounds/va.mp3",
+                    "tag": "semivowel"
+                  }
+                ]
+              }
+            ],
+            "examples": [
+              {
+                "sound": "pha",
+                "word": "phenyāya"
+              },
+              {
+                "sound": "bha",
+                "word": "kulālebhyaḥ"
+              }
+            ],
+            "vowels": [
+              "u",
+              "ū",
+              "o",
+              "au"
+            ]
+          },
+          {
+            "table": true,
+            "eyebrow": "All together",
+            "title": "The whole map",
+            "text": "Each row runs plain, with air, plain, with air, nasal. The sounds after the line are made at the same place."
+          }
+        ]
+      }
+    ],
+    "source": "Vedas4All — VedaStudy: The Science of Sound, module 1"
+  },
+  {
+    "id": "pronunciation",
+    "order": 4,
     "module": "Module 2",
     "title": "Learning Pronunciations",
     "subtitle": "The Science of Sound",
@@ -456,7 +869,7 @@
   },
   {
     "id": "continuity-anusvara",
-    "order": 4,
+    "order": 5,
     "module": "Module 3",
     "title": "Continuity — Anusvāra",
     "subtitle": "The Science of Sound",
@@ -807,7 +1220,7 @@
   },
   {
     "id": "continuity-visarga",
-    "order": 5,
+    "order": 6,
     "module": "Module 4",
     "title": "Continuity — Visarga",
     "subtitle": "The Science of Sound",
@@ -1105,7 +1518,7 @@
   },
   {
     "id": "pauses-holdings",
-    "order": 6,
+    "order": 7,
     "module": "Module 5",
     "title": "Discontinuity — Pauses & Holdings",
     "subtitle": "The Science of Sound",

@@ -21,6 +21,32 @@ export interface SandhiGroup {
   note?: string;
 }
 
+/** One sound in a step-through lesson; it becomes a play button once its recording is in /public. */
+export interface LessonSound {
+  iast: string;
+  devanagari: string;
+  audio?: string;
+  /** A small word under the sound, e.g. "+ air" or "nasal". */
+  tag?: string;
+}
+
+/** One card of a step-through lesson. */
+export interface LessonStep {
+  /** Which point on the mouth arc lights up, by its id in the block's `places`. */
+  place?: string;
+  eyebrow?: string;
+  title: string;
+  /** Paragraphs separated by a blank line. */
+  text?: string;
+  /** Vowels from Lesson 1 made at the same place. */
+  vowels?: string[];
+  groups?: { label: string; sounds: LessonSound[] }[];
+  /** Words from the chants that carry a sound of this place. */
+  examples?: { sound: string; word: string }[];
+  /** Show every place step's sounds together, one row per place. */
+  table?: boolean;
+}
+
 export type Block =
   | { type: "levels"; heading: string; intro?: string; items: { sanskrit: string; english: string; seat: string }[] }
   | { type: "verse"; heading: string; iast: string; notes: { term: string; meaning: string }[] }
@@ -36,6 +62,8 @@ export type Block =
   | { type: "sounds"; heading: string; intro?: string; items: { iast: string; devanagari: string; guide: string; example: string; audio?: string }[]; footnotes?: string[] }
   /** The listening tool that names the note a student chants on. */
   | { type: "scale"; heading: string }
+  /** A lesson taken one card at a time, with the mouth arc showing where each sound is made. */
+  | { type: "steps"; heading?: string; places: { id: string; label: string }[]; steps: LessonStep[] }
   | { type: "next"; heading: string; items: { sound: string; label: string; place: string }[] };
 
 export interface Module {

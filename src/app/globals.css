@@ -236,3 +236,50 @@ body {
 .hide-scrollbar {
   scrollbar-width: none;
 }
+
+/* ---------------------------------------------------------------- */
+/* Mouth arc (step-through lessons)                                  */
+/* ---------------------------------------------------------------- */
+
+/* The lit stretch draws in from the throat end towards the place just
+   reached. The path is given pathLength=1, so one unit is the whole of it. */
+.arc-draw {
+  stroke-dasharray: 1 1;
+  animation: arc-draw 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes arc-draw {
+  from { stroke-dashoffset: -1; }
+  to { stroke-dashoffset: 0; }
+}
+
+.arc-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: arc-pulse 2.2s ease-in-out infinite;
+}
+@keyframes arc-pulse {
+  0%, 100% { transform: scale(0.8); opacity: 0.9; }
+  50% { transform: scale(1.25); opacity: 0.35; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .arc-pulse { animation: none; }
+}
+
+/* The big forward button of a step-through lesson. */
+.continue-btn {
+  color: #08111a;
+  background: linear-gradient(
+    100deg,
+    var(--accent),
+    color-mix(in srgb, var(--accent) 72%, #2b5773)
+  );
+  box-shadow: 0 14px 30px -14px color-mix(in srgb, var(--accent) 70%, transparent);
+  transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+.continue-btn:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+.continue-btn:active {
+  transform: translateY(1px);
+}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useSound } from "@/lib/useSound";
 import { rich } from "@/lib/richText";
 
 /**
@@ -9,10 +9,6 @@ import { rich } from "@/lib/richText";
  * whole tile is the button — a student on a phone should not have to aim
  * for a small icon to hear it again.
  */
-
-// Only one sound plays at a time across the page; starting another stops
-// the one before it.
-let current: HTMLAudioElement | null = null;
 
 export interface Sound {
   iast: string;
@@ -24,36 +20,7 @@ export interface Sound {
 }
 
 export default function SoundTile({ sound, hasAudio }: { sound: Sound; hasAudio: boolean }) {
-  const [playing, setPlaying] = useState(false);
-  const ref = useRef<HTMLAudioElement | null>(null);
-
-  useEffect(
-    () => () => {
-      ref.current?.pause();
-      if (current === ref.current) current = null;
-    },
-    []
-  );
-
-  function toggle() {
-    if (!sound.audio) return;
-    if (playing) {
-      ref.current?.pause();
-      return;
-    }
-    current?.pause();
-    if (!ref.current) {
-      const el = new Audio(sound.audio);
-      el.addEventListener("pause", () => setPlaying(false));
-      el.addEventListener("ended", () => setPlaying(false));
-      ref.current = el;
-    }
-    const el = ref.current;
-    el.currentTime = 0;
-    current = el;
-    setPlaying(true);
-    el.play().catch(() => setPlaying(false));
-  }
+  const { playing, toggle } = useSound(sound.audio);
 
   const body = (
     <>

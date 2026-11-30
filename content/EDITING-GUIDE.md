@@ -215,3 +215,30 @@ The Vedas 101 tab — the beginners' first class — lives in its own file,
   new word.
 
 Bold and italics work here exactly as in `chants.json`.
+
+## Recordings for the Fundamentals lessons
+
+The sound tiles in Lesson 1 (Vowels) and the sound chips in Lesson 2
+(Consonants) become play buttons on their own once their recording is
+in `public/audio/sounds/`. Nothing else needs changing: drop the file in,
+rebuild, and the button appears. A sound with no file just shows its
+letter.
+
+The file names are plain letters, with a doubled letter for the dotted
+(curled-back) sounds:
+
+| Place  | Sounds and file names |
+|--------|-----------------------|
+| Throat | ka `ka` · kha `kha` · ga `ga` · gha `gha` · ṅa `nga` · ha `ha` |
+| Palate | ca `ca` · cha `cha` · ja `ja` · jha `jha` · ña `nya` · ya `ya` · śa `sha` |
+| Roof   | ṭa `tta` · ṭha `ttha` · ḍa `dda` · ḍha `ddha` · ṇa `nna` · ra `ra` · ṣa `ssa` |
+| Teeth  | ta `ta` · tha `tha` · da `da` · dha `dha` · na `na` · la `la` · sa `sa` |
+| Lips   | pa `pa` · pha `pha` · ba `ba` · bha `bha` · ma `ma` · va `va` |
+
+Each is an `.mp3`, e.g. `public/audio/sounds/kha.mp3`. The names are set
+per sound in `content/fundamentals.json` (`"audio"`), so a different
+name can be used by changing it there.
+
+The Consonants lesson is one `"steps"` block: each step is one card, and
+its `"place"` lights that point on the mouth arc. The last step,
+`"table": true`, gathers every place's sounds into one map.

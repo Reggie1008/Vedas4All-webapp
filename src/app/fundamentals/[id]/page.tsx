@@ -9,6 +9,7 @@ import SandhiChart from "@/components/SandhiChart";
 import FontSizeControl from "@/components/FontSizeControl";
 import SoundTile from "@/components/SoundTile";
 import FindYourScale from "@/components/FindYourScale";
+import StepLesson from "@/components/StepLesson";
 import { rich } from "@/lib/richText";
 
 export function generateStaticParams() {
@@ -315,6 +316,18 @@ export default async function ModulePage({
             )}
 
             {b.type === "scale" && <FindYourScale />}
+
+            {b.type === "steps" && (
+              <StepLesson
+                places={b.places}
+                steps={b.steps}
+                recorded={b.steps
+                  .flatMap((st) => st.groups ?? [])
+                  .flatMap((g) => g.sounds)
+                  .map((so) => so.audio)
+                  .filter((a): a is string => recorded(a))}
+              />
+            )}
 
             {b.type === "sounds" && (
               <>
